@@ -4,4 +4,4 @@ Algún texto de relleno
 
 ## Subtitulo
 
-ir aqui para el contacto 
+ir aqui para [el contacto](https://github.com/Delvervarela/legion-del-mal.wiki.git) 
